@@ -1,5 +1,5 @@
 from pydantic import BaseModel, Field
 
 class FinalOutput(BaseModel):
-    """Respond to the user in this format."""
-    response: str = Field(description="answer the question in 300 tokens")
+    """Respond to the question in below format."""
+    response: str = Field(description="First check the human message, if the query needed tool message, use it, otherwise use AI message to respond")
